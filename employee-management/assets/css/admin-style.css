@@ -1,0 +1,11 @@
+
+.employees td.description.column-description {
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 4;
+    word-wrap: break-word;
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 8px 10px;
+    padding: 0;
+}
